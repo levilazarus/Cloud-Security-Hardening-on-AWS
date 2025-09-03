@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "ec2:Describe*",
+        "s3:ListAllMyBuckets",
+        "s3:ListBucket",
+        "iam:List*",
+        "cloudtrail:Describe*",
+        "guardduty:Get*",
+        "guardduty:List*"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
